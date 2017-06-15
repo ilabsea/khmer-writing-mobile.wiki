@@ -14,7 +14,7 @@ You can get your lessons by querying
 - /api/v1/grades/:grade_id/lessons
 
 ```json
-[{"id": 7,"name": "របៀបគូសបន្ទាត់ និងខ្សែកោង","grade_id": 1,"created_at": "2017-05-08T07:05:45.000Z","updated_at": "2017-05-08T07:05:45.000Z","khmer_numeric": "១","background": "1"}]
+[{"id": 1,"name": "របៀបគូសបន្ទាត់ និងខ្សែកោង","grade_id": 1,"created_at": "2017-05-08T07:05:45.000Z","updated_at": "2017-05-08T07:05:45.000Z","khmer_numeric": "១","background": "1"}]
 ```
 
 You can get writing method by querying
@@ -28,7 +28,7 @@ You can get lesson content by querying
 - /api/v1/lessons/lesson_id/contents
 
 ```json
-[{"id": 810,"content": "image1","writing_method_id": 4,"lesson_id": 72,"created_at": "2017-05-12T04:23:55.000Z","updated_at": "2017-05-12T04:23:55.000Z","content_in_khmer": "","image_clue": {"url": "/uploads/clue/clue_12.png"},"audio": {"url": null},"image": {"url": "/uploads/image/image_123.png"},
+[{"id": 1,"content": "image1","writing_method_id": 1,"lesson_id": 1,"created_at": "2017-05-12T04:23:55.000Z","updated_at": "2017-05-12T04:23:55.000Z","content_in_khmer": "","image_clue": {"url": "/uploads/clue/clue_12.png"},"audio": {"url": null},"image": {"url": "/uploads/image/image_123.png"},
 "image_answer": {"url": "/uploads/answer/answer_123.png"
 }}]
 ```
